@@ -1,0 +1,6 @@
+{
+  "name": "Claude - AI Assistant",
+  "description": "A full-stack AI chat assistant clone with conversations, branching, artifacts, projects, folders, prompt library, and rich markdown rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
